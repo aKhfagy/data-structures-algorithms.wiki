@@ -1,4 +1,4 @@
-Welcome to the Data-Structures-and-Algorithms-Specialization wiki!
+Welcome to the Data Structures and Algorithms wiki!
 
 ### Courses:
 
@@ -73,12 +73,3 @@ Welcome to the Data-Structures-and-Algorithms-Specialization wiki!
    - [Overlap graph](https://github.com/aKhfagy/Data-Structures-and-Algorithms-Specialization/tree/master/Courses/110%20-%20Genome%20Assembly%20Programming%20Challenge/week1).
    - [De Bruijn graph](https://github.com/aKhfagy/Data-Structures-and-Algorithms-Specialization/tree/master/Courses/110%20-%20Genome%20Assembly%20Programming%20Challenge/week2).
    - [Genome Assembly Faces Real Sequencing Data](https://github.com/aKhfagy/Data-Structures-and-Algorithms-Specialization/tree/master/Courses/110%20-%20Genome%20Assembly%20Programming%20Challenge/week3)
-
-### N.B.
-  - All the assignments were done in C++.
-  - If you wish to use the problems outside of Coursera you're free to use them. 
-  - Don't use these problems to submit in the specialization as it violates the [Coursera Honor Code](https://learner.coursera.help/hc/en-us/articles/209818863-Coursera-Honor-Code).
-
-# Creative Commons Zero v1.0 Universal
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/80x15/png/cc-zero.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Public Domain](https://mirrors.creativecommons.org/presskit/buttons/80x15/png/publicdomain.png)](https://creativecommons.org/share-your-work/public-domain/)
